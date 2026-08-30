@@ -1,5 +1,7 @@
 # Pixel Buddy Online
 
+**[Open it \u2192 ada808.github.io/pixel-buddy-online](https://ada808.github.io/pixel-buddy-online/)**
+
 The browser version of Pixel Buddy. One self-contained file — `index.html` —
 with no build step, no dependencies and no server required.
 
