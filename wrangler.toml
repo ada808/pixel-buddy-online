@@ -1,0 +1,12 @@
+# Pixel Buddy Online on Cloudflare: a Worker that serves only static assets.
+# `npx wrangler deploy` from this folder publishes index.html to
+# https://pixel.hahahaudio.com and https://pixel-buddy.adababar.workers.dev
+name = "pixel-buddy"
+compatibility_date = "2026-09-01"
+
+routes = [{ pattern = "pixel.hahahaudio.com", custom_domain = true }]
+# Kept on: saved drawings belong to the address they were made at.
+workers_dev = true
+
+[assets]
+directory = "."
